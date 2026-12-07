@@ -75,3 +75,41 @@ coverage, risk rules, missing-data handling, and prototype limitations.
 ### Prototype Limitations
 
 NULL FORGE is a demonstration prototype. Its scores, risk flags, and placement-readiness values use explicit rules and heuristic mappings; they are not a trained or validated predictive AI model. Missing values are not silently replaced with zero. The 85 synthetic records are illustrative demonstration data, not actual student outcomes. Results demonstrate a decision-support workflow and are not validated claims about institutional performance.
+
+---
+
+## Application Screenshots
+
+Explore the NULL FORGE Student Success Analytics Platform through its key application views.
+
+<table>
+<tr>
+<td width="50%">
+<img src="docs/screenshots/screenshot-01.png" width="100%" alt="NULL FORGE screenshot 1"/>
+</td>
+<td width="50%">
+<img src="docs/screenshots/screenshot-02.png" width="100%" alt="NULL FORGE screenshot 2"/>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="docs/screenshots/screenshot-03.png" width="100%" alt="NULL FORGE screenshot 3"/>
+</td>
+<td width="50%">
+<img src="docs/screenshots/screenshot-04.png" width="100%" alt="NULL FORGE screenshot 4"/>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="docs/screenshots/screenshot-05.png" width="100%" alt="NULL FORGE screenshot 5"/>
+</td>
+<td width="50%">
+<img src="docs/screenshots/screenshot-06.png" width="100%" alt="NULL FORGE screenshot 6"/>
+</td>
+</tr>
+</table>
+
+**Live Demo:** https://null-forge-student-success.vercel.app/
+
+**Source Code:** https://github.com/JettiPrasad/null-forge-student-success
+
